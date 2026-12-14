@@ -232,6 +232,10 @@ Retain native phone timestamps and use the canonical RINEX epochs associated wit
 
 The supplied code is the [sky-mask decoder](skymask.py). Use `read_skymask_frame(path, frame_index)` to read a frame with its timestamp, row identifier and validity. Other data are provided in their native formats.
 
+## Original benchmark results
+
+The [recording-level results (full-resolution PNG)](assets/original-benchmark-results.png) report horizontal errors on the epochs when each method returned a valid estimate. Availability is the percentage of eligible reference epochs with a valid estimate. The methods may cover different epochs, so the error statistics can differ from the common-epoch results in the revised paper. Dashes mark the two 0421-AM recordings excluded from TDL-GNSS testing because they were used for training.
+
 ## Citation and terms
 
 The paper is in preparation: *PedROAM: A Smartphone Multisensory Dataset for Benchmarking Urban Pedestrian Positioning Algorithms*. Final author/citation metadata and project code/data licenses are pending.
